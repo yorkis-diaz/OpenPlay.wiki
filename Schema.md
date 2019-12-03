@@ -71,6 +71,11 @@
     <td>null false, indexed</td>
   </tr>
   <tr>
+    <td>info</td>
+    <td>string</td>
+    <td>null false</td>
+  </tr>
+  <tr>
     <td>location</td>
     <td>string</td>
     <td>null false, indexed, unique</td>

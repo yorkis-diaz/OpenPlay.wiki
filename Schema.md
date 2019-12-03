@@ -191,6 +191,21 @@
     <td>null false, primary key</td>
   </tr>
   <tr>
+    <td>title</td>
+    <td>string</td>
+    <td>null false</td>
+  </tr>
+  <tr>
+    <td>body</td>
+    <td>string</td>
+    <td>null false</td>
+  </tr>
+  <tr>
+    <td>rating</td>
+    <td>integer</td>
+    <td>null false</td>
+  </tr>
+  <tr>
     <td>reviewer_id</td>
     <td>integer</td>
     <td>null false, indexed</td>

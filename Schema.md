@@ -140,6 +140,43 @@
 * index on `skill_level`
 * index on `location`
 
+## Reservations
+<table>
+  <tr>
+    <th>Column Name</th>
+    <th>Data Type</th>
+    <th>Details</th>
+  </tr>
+  <tr>
+    <td>id</td>
+    <td>integer</td>
+    <td>null false, primary key</td>
+  </tr>
+  <tr>
+    <td>user_id</td>
+    <td>integer</td>
+    <td>null false, indexed</td>
+  </tr>
+  <tr>
+    <td>event_id</td>
+    <td>integer</td>
+    <td>null false, indexed</td>
+  </tr>
+  <tr>
+    <td>created_at</td>
+    <td>datetime</td>
+    <td>null false</td>
+  </tr>
+  <tr>
+    <td>updated_at</td>
+    <td>datetime</td>
+    <td>null false</td>
+  </tr>
+</table>
+
+* index on `reviewer_id`
+* index on `event_id`
+
 ## Reviews
 <table>
   <tr>

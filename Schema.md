@@ -1,3 +1,5 @@
+## Users
+
 <table>
   <tr>
     <th>Column Name</th>
@@ -48,3 +50,81 @@
 
 * index on `email, unique: true`
 * index on `session_token, unique: true`
+
+
+## Events
+
+<table>
+  <tr>
+    <th>Column Name</th>
+    <th>Data Type</th>
+    <th>Details</th>
+  </tr>
+  <tr>
+    <td>id</td>
+    <td>integer</td>
+    <td>null false, primary key</td>
+  </tr>
+  <tr>
+    <td>name</td>
+    <td>string</td>
+    <td>null false, indexed</td>
+  </tr>
+  <tr>
+    <td>location</td>
+    <td>string</td>
+    <td>null false, indexed, unique</td>
+  </tr>
+  <tr>
+    <td>type</td>
+    <td>string</td>
+    <td>null false</td>
+  </tr>
+  <tr>
+    <td>start_time</td>
+    <td>Time</td>
+    <td>null false</td>
+  </tr>
+  <tr>
+    <td>date</td>
+    <td>Date</td>
+    <td>null false</td>
+  </tr>
+  <tr>
+    <td>phone</td>
+    <td>string</td>
+    <td>null false</td>
+  </tr>
+  <tr>
+    <td>skill_level</td>
+    <td>string</td>
+    <td>null false, indexed, unique</td>
+  </tr>
+  <tr>
+    <td>address</td>
+    <td>string</td>
+    <td>null false</td>
+  </tr>
+  <tr>
+    <td>capacity</td>
+    <td>integer</td>
+    <td>null false</td>
+  </tr>
+  <tr>
+    <td>created_at</td>
+    <td>datetime</td>
+    <td>null false</td>
+  </tr>
+  <tr>
+    <td>updated_at</td>
+    <td>datetime</td>
+    <td>null false</td>
+  </tr>
+</table>
+
+* index on `skill_level`
+* index on `location`
+
+
+
+

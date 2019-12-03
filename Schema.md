@@ -153,7 +153,7 @@
     <td>null false, primary key</td>
   </tr>
   <tr>
-    <td>user_id</td>
+    <td>participant_id</td>
     <td>integer</td>
     <td>null false, indexed</td>
   </tr>
@@ -174,8 +174,9 @@
   </tr>
 </table>
 
-* index on `reviewer_id`
+* index on `participant_id`
 * index on `event_id`
+* index on `participant_id, event_id`
 
 ## Reviews
 <table>

@@ -106,6 +106,11 @@
     <td>null false, indexed, unique</td>
   </tr>
   <tr>
+    <td>rating</td>
+    <td>rating</td>
+    <td>null false, default 0</td>
+  </tr>
+  <tr>
     <td>address</td>
     <td>string</td>
     <td>null false</td>

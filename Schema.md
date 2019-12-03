@@ -153,6 +153,22 @@
     <td>null false, primary key</td>
   </tr>
   <tr>
+    <td>time</td>
+    <td>time</td>
+    <td>null false</td>
+  </tr>
+  <tr>
+    <td>num_participants</td>
+    <td>integer</td>
+    <td>null false</td>
+  </tr>
+
+  <tr>
+    <td>date</td>
+    <td>date</td>
+    <td>null false</td>
+  </tr>
+  <tr>
     <td>participant_id</td>
     <td>integer</td>
     <td>null false, indexed</td>

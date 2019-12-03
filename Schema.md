@@ -121,6 +121,11 @@
     <td>null false</td>
   </tr>
   <tr>
+    <td>cost</td>
+    <td>float</td>
+    <td>null false</td>
+  </tr>
+  <tr>
     <td>created_at</td>
     <td>datetime</td>
     <td>null false</td>

@@ -76,9 +76,24 @@
     <td>null false</td>
   </tr>
   <tr>
-    <td>location</td>
+    <td>event_city</td>
     <td>string</td>
-    <td>null false, indexed, unique</td>
+    <td>null false</td>
+  </tr>
+  <tr>
+    <td>event_state</td>
+    <td>string</td>
+    <td>null false</td>
+  </tr>
+  <tr>
+    <td>event_zipcode</td>
+    <td>string</td>
+    <td>null false</td>
+  </tr>
+  <tr>
+    <td>event_country</td>
+    <td>string</td>
+    <td>null false</td>
   </tr>
   <tr>
     <td>type</td>

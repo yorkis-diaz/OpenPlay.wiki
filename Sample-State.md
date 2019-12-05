@@ -8,7 +8,7 @@
               info: "Teams of two compete to end top prices",
               event_city: "New York City",
               state: "New York",
-              event_zipcoode: "10003",
+              event_zipcode: "10003",
               type: "Volleyball",
               start_time: 02:00:00,
               phone: "212-222-2200", 
@@ -24,7 +24,7 @@
               info: "Players compete with each other for a chance at the top prices",
               event_city: "Pasadena",
               state: "California",
-              event_zipcoode: "10003",
+              event_zipcode: "10003",
               type: "Trading Card",
               start_time: 12: 00: 00,
               phone: "626-000-000",
@@ -88,6 +88,19 @@
               body: "Had a great time. Will definitely be back",
               rating: 5,
               reviewer_id: 5,
+              event_id: 3
+          },
+      },
+      savedEvents: {
+          1: {
+              id: 1,
+              user_id: 1
+              event_id: 4,
+              event_id: 1
+          },
+          2: {
+              id: 2,
+              user_id: 4
               event_id: 3
           },
       } 

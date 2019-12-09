@@ -11,6 +11,7 @@
               eventCity: "New York City",
               eventState: "New York",
               eventZipcode: "10003",
+              eventCountry: "United Sates"
               eventType: "Volleyball",
               participationOpenTime: 09:00:00
               participationCloseTime: 05:00:00
@@ -31,6 +32,7 @@
               eventCity: "Pasadena",
               eventState: "California",
               eventZipcode: "91104",
+              eventCountry: "United Sates"
               eventType: "Trading Card",
               participationOpenTime: 10:00:00
               participationCloseTime: 10:00:00

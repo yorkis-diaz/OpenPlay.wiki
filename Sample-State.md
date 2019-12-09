@@ -9,13 +9,12 @@
               lat: 40.735091,
               lng: -73.990801
               eventCity: "New York City",
-              state: "New York",
+              eventState: "New York",
               eventZipcode: "10003",
-              type: "Volleyball",
+              eventType: "Volleyball",
               participationOpenTime: 09:00:00
               participationCloseTime: 05:00:00
               eventDuration: 1.00
-              startTime: 02:00:00,
               phone: "212-222-2200", 
               skillLevel: "Beginners",
               rating: 4,
@@ -30,13 +29,12 @@
               lat: 34.164000,
               lng: -118.130781
               eventCity: "Pasadena",
-              state: "California",
+              eventState: "California",
               eventZipcode: "91104",
-              type: "Trading Card",
+              eventType: "Trading Card",
               participationOpenTime: 10:00:00
               participationCloseTime: 10:00:00
               eventDuration: 4.00
-              startTime: 12: 00: 00,
               phone: "626-000-000",
               skillLevel: "Advanced",
               rating: 4.5,

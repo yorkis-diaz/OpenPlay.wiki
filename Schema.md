@@ -168,6 +168,8 @@
 </table>
 
 * index on `skill_level`
+* index on `event_city`
+* index on `name`
 
 ## Reservations
 <table>

@@ -122,7 +122,7 @@
   </tr>
   <tr>
     <td>event_duration</td>
-    <td>integer</td>
+    <td>float</td>
     <td>null false</td>
   </tr>
   <tr>

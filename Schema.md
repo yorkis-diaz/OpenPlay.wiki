@@ -168,7 +168,6 @@
 </table>
 
 * index on `skill_level`
-* index on `location`
 
 ## Reservations
 <table>
@@ -273,7 +272,6 @@
   </tr>
 </table>
 
-* index on `reviewer_id`
 * index on `event_id`
 
 ## SavedEvents

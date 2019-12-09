@@ -7,7 +7,7 @@ API Endpoints
 ###  `Users`
 * `GET /api/users/:id` => return a single user information for user profile features. 
 * `POST /api/users/` => used for User account creation
-* `PATCH /api/users/:id/edit` => used for updating user information
+* `PATCH /api/users/:id/` => used for updating user information
 * `DELETE /api/users/:id/` => used for deleting a User account
 
 ###  `Session`

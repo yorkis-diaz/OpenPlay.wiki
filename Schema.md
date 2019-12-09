@@ -276,6 +276,7 @@
 
 * index on `event_id`
 
+
 ## SavedEvents
 <table>
   <tr>

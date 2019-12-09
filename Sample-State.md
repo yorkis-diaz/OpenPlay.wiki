@@ -102,23 +102,18 @@
               eventId: 3,
               reservationId: 1
           },
-      },
-      savedEvents: {
-          1: {
-              id: 1,
-              userId: 1
-              eventId: 4
-          },
-          2: {
-              id: 2,
-              userId: 4
-              eventId: 3
-          },
-      } 
+      }
   },
+
+  session: {
+      currentUserId: 4,
+      SavedEventIds = [5,3,7]
+  },
+
   ui: {
       loading: true,
   },
+
   errors: {
       login: ["Invalid Email/Password"],
       signup: ["Must fill all fields"],

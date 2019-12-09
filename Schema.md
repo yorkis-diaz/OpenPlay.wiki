@@ -106,7 +106,7 @@
     <td>null false</td>
   </tr>
   <tr>
-    <td>type</td>
+    <td>event_type</td>
     <td>string</td>
     <td>null false</td>
   </tr>

@@ -14,12 +14,17 @@ Content within `Main Content`
   * <SearchBarForm />
   * <RecentEvents />
   * <RecentEvents />
-  * `/login`
-  * `/signup`
-  * `/logout`
-  * `/users/:id`
-  * `/users/:id/reservations`
-  * `/events/:id`
+  * <EventIndexContainer />
+
+* /search
+  "List View"
+     * <EventItems />
+     * <FiltersComponent />
+  "Map View"
+     * <MapComponent />
+     * <EventItems />
+     * <FiltersComponent />
+
 
 * /login
   * <SignInForm />
@@ -28,14 +33,16 @@ Content within `Main Content`
   * <SignUpForm />
 
 * /users/:id
-  * <ReservationItem />
+  * <ReservationItems />
   * <ProfileDetails />
-  * <ReviewItem />
+  * <ReviewItems />
   * <SavedEvents />
 
 * /events/:id
-  * `/events/:id/reviews`
+  * <ReviewItems />
   * <ReservationForm />
   * <EventDetails />
-  * <ReservationForm />
+      * <MapComponent />
+      * <PhotosComponent />
+      * <DisplayInfoComponent />
 ```

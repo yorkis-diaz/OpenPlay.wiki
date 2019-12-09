@@ -76,6 +76,16 @@
     <td>null false</td>
   </tr>
   <tr>
+    <td>lat</td>
+    <td>float</td>
+    <td>null false</td>
+  </tr>
+  <tr>
+    <td>lng</td>
+    <td>float</td>
+    <td>null false</td>
+  </tr>
+  <tr>
     <td>event_city</td>
     <td>string</td>
     <td>null false</td>
@@ -101,13 +111,18 @@
     <td>null false</td>
   </tr>
   <tr>
-    <td>start_time</td>
+    <td>participation_open_time</td>
     <td>Time</td>
     <td>null false</td>
   </tr>
   <tr>
-    <td>date</td>
-    <td>Date</td>
+    <td>participation_close_time</td>
+    <td>Time</td>
+    <td>null false</td>
+  </tr>
+  <tr>
+    <td>event_duration</td>
+    <td>integer</td>
     <td>null false</td>
   </tr>
   <tr>
@@ -222,11 +237,6 @@
     <td>null false, primary key</td>
   </tr>
   <tr>
-    <td>title</td>
-    <td>string</td>
-    <td>null false</td>
-  </tr>
-  <tr>
     <td>body</td>
     <td>string</td>
     <td>null false</td>
@@ -239,10 +249,15 @@
   <tr>
     <td>reviewer_id</td>
     <td>integer</td>
-    <td>null false, indexed</td>
+    <td>null false</td>
   </tr>
   <tr>
     <td>event_id</td>
+    <td>integer</td>
+    <td>null false, indexed</td>
+  </tr>
+  <tr>
+    <td>reservation_id</td>
     <td>integer</td>
     <td>null false, indexed</td>
   </tr>

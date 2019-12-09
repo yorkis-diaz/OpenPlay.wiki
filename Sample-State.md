@@ -86,7 +86,6 @@
       reviews: {
           1: {
               id: 1,
-              title: "Great atmostphere",
               body: "The venue is very clean and well maintained",
               rating: 5,
               reviewerId: 3,
@@ -95,7 +94,6 @@
           },
           2: {
               id: 2,
-              title: "Enjoyed it",
               body: "Had a great time. Will definitely be back",
               rating: 5,
               reviewerId: 5,
